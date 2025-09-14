@@ -1,0 +1,9 @@
+# Archivo de ejemplo para PostgreSQL Service
+# Copia este archivo a ~/.pg_service.conf y reemplaza los valores con tus credenciales reales
+
+[mi_servicio]
+host=localhost
+port=5432
+user=TU_USUARIO
+password=TU_CONTRASEÑA
+dbname=TU_BASE_DE_DATOS

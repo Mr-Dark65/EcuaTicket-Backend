@@ -1,0 +1,5 @@
+# Archivo de ejemplo para autenticación automática de PostgreSQL
+# Copia este archivo a ~/.pgpass y reemplaza los valores
+
+# Formato: host:port:database:username:password
+localhost:5432:TU_BASE_DE_DATOS:TU_USUARIO:TU_CONTRASEÑA
